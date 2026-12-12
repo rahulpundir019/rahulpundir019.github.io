@@ -155,3 +155,6 @@ body.essay-home,body.subpage{background:#0c0c0b;color:#e8e6e1;font-family:Georgi
  .subpage .site-header nav a{font-size:15px}
  .subpage .recommendation-list li{grid-template-columns:1fr;gap:3px}
 }
+
+/* Reading entries occupy the full text column when no category label is present */
+.subpage .recommendation-list li>div:first-child{grid-column:1/-1}
