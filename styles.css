@@ -58,3 +58,44 @@ body.essay-home{background:#090a09;color:#e8e9e5;font-family:Arial,Helvetica,san
 .simple-footer{padding:16px 0 28px;border-top:1px solid #30332f;font-size:12px;color:#aeb1a9}
 .simple-footer a{font-size:12px}
 @media(max-width:600px){.simple-header,.simple-footer,.simple-main{width:min(100% - 36px,760px)}.simple-header{align-items:flex-start;flex-direction:column;gap:12px;padding:20px 0 16px}.simple-header nav{gap:8px 15px}.simple-header nav a{min-height:36px;display:inline-flex;align-items:center}.simple-main{margin-top:38px}.simple-main h1{font-size:21px}.simple-lead{font-size:15px}.simple-section{padding-top:17px}}
+
+/* Matching text-first style for all subpages */
+body.subpage{background:#090a09;color:#e8e9e5;font:15px/1.75 Arial,Helvetica,sans-serif}
+.subpage a{color:#e8e9e5;text-decoration:underline;text-decoration-color:#737870;text-underline-offset:3px}
+.subpage a:hover{color:#c8ec80;text-decoration-color:#c8ec80}
+.subpage :focus-visible{outline:3px solid #c8ec80;outline-offset:4px}
+.subpage .site-header,.subpage .site-footer{width:min(100% - 48px,760px);height:auto;min-height:0;border-color:#30332f;font-size:13px}
+.subpage .site-header{padding:20px 0;align-items:center}
+.subpage .site-header nav{gap:16px;flex-wrap:wrap}
+.subpage .site-header nav a,.subpage .header-link,.subpage .site-footer>a:last-child{font-size:12px;min-height:36px}
+.subpage .site-header .wordmark,.subpage .site-footer .wordmark{text-decoration:none;font-size:15px;letter-spacing:0}
+.subpage main.wrap{width:min(100% - 48px,760px)}
+.subpage .page-intro{padding:34px 0 24px;border-color:#30332f}
+.subpage .back-link{margin:0 0 24px;color:#b0b4aa}
+.subpage .page-intro h1{font:700 27px/1.4 Arial,Helvetica,sans-serif;letter-spacing:-.3px;margin:8px 0 12px}
+.subpage .page-intro h1 span{font:inherit;color:inherit;letter-spacing:inherit}
+.subpage .page-intro .intro-copy{font-size:15px;line-height:1.8;color:#d0d2cc}
+.subpage .section,.subpage .reading-section{padding:23px 0 18px;border-color:#30332f}
+.subpage .section-heading{margin-bottom:12px}
+.subpage .section-heading h2,.subpage .reading-section .section-heading h2{font:700 16px/1.5 Arial,Helvetica,sans-serif;letter-spacing:0;margin:0}
+.subpage .eyebrow{color:#aeb1a9;font-size:10px}
+.subpage .recommendation-list{border-color:#30332f}
+.subpage .recommendation-list li{grid-template-columns:110px 1fr;padding:15px 0;border-color:#30332f}
+.subpage .recommendation-type,.subpage .recommendation-list li p{color:#aeb1a9}
+.subpage .recommendation-list h3{font:600 15px/1.65 Arial,Helvetica,sans-serif}
+.subpage .reading-list,.subpage .to-read-list{border-color:#30332f}
+.subpage .reading-item,.subpage .to-read-list li{border-color:#30332f}
+.subpage .reading-item h3{font:600 15px/1.65 Arial,Helvetica,sans-serif}
+.subpage .book-note,.subpage .reading-note p:last-child,.subpage .to-read-list li span:last-child{color:#b0b4aa}
+.subpage .tags span,.subpage .reading-status{background:transparent;border:1px solid #464a43;color:#b9bdb3}
+.subpage .project-grid,.subpage .interest-grid{display:block}
+.subpage .project-card,.subpage .interest-card{padding:15px 0;border:0;border-bottom:1px solid #30332f;min-height:0}
+.subpage .project-art{display:none}
+.subpage .interest-icon{display:none}
+.subpage .closing,.subpage .reading-note,.subpage .coming-soon{background:transparent;border:0;border-top:1px solid #30332f;border-radius:0;padding:22px 0;margin:24px 0 40px}
+.subpage .coming-soon h2{font:700 20px/1.5 Arial,Helvetica,sans-serif;letter-spacing:0}
+.subpage .coming-soon h2 span{font:inherit;color:inherit}
+.subpage .coming-soon .coming-mark{display:none}
+.subpage .button,.subpage .button-light{background:transparent;color:#e8e9e5;border:1px solid #72776e;border-radius:2px}
+.subpage .site-footer{padding:17px 0 25px;color:#aeb1a9}
+@media(max-width:600px){.subpage .site-header,.subpage .site-footer,.subpage main.wrap{width:min(100% - 36px,760px)}.subpage .site-header{align-items:flex-start;flex-direction:column;gap:8px}.subpage .site-header nav{gap:8px 15px}.subpage .page-intro h1{font-size:24px}.subpage .recommendation-list li{grid-template-columns:78px 1fr}}
