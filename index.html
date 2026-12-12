@@ -3,59 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The personal website of Rahul Pundir: work, projects, notes, and things worth sharing.">
-  <meta name="theme-color" content="#151714">
-  <title>Rahul Pundir — Personal website</title>
+  <meta name="description" content="Rahul Pundir — Accessibility QA, projects, and things worth sharing.">
+  <meta name="theme-color" content="#090a09">
+  <title>Rahul Pundir — Accessibility QA</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="essay-home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="#top" aria-label="Rahul Pundir, home"></><span>.</span></a>
+  <header class="simple-header">
+    <a href="#main" aria-label="Rahul Pundir, home">Rahul Pundir</a>
     <nav aria-label="Main navigation">
-      <a href="#experience">Experience</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#elsewhere">Elsewhere</a>
+      <a href="#experience">Experience</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#elsewhere">Elsewhere</a>
     </nav>
-    <a class="header-link" href="rahulpundir019@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
   </header>
+  <main id="main" class="simple-main">
+    <h1>Accessibility QA / curious builder</h1>
+    <p class="simple-lead">I work in accessibility quality assurance, helping teams make digital experiences work better for more people. I also build small tools, explore new ideas, and share things I’ve found useful.</p>
+    <p class="simple-links"><a href="https://www.linkedin.com/in/rahulpundir019/">LinkedIn</a> · <a href="https://github.com/rahulpundir019">GitHub</a> · <a href="https://www.youtube.com/@RahulPundir019">YouTube</a> · <a href="mailto:hello@example.com">Email</a></p>
 
-  <main id="main" class="wrap">
-    <section class="intro" id="top">
-      <h1>Hi, I’m <span>Rahul Pundir.</span></h1>
-      <p class="intro-copy">I’m a <strong> Senior Software Enigneer</strong> interested in <strong>building and testing </strong>. This is my little corner of the internet—a home for my work, projects, and things I find worth sharing.</p>
-      <div class="intro-actions"><a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a></div>
-      <div class="social-links"><a href="https://www.linkedin.com/">LinkedIn ↗</a><a href="https://github.com/">GitHub ↗</a><a href="https://www.youtube.com/@RahulPundir019">YouTube ↗</a></div>
+    <section id="experience" class="simple-section">
+      <h2>Work experience</h2>
+      <p><strong>Senior Accessibility QA, TEKsystems Global Services</strong> <span class="simple-meta">(current · Hyderabad, India)</span></p>
+      <p><strong>Accessibility QA, HCLTech</strong> <span class="simple-meta">(October 2020 – May 2025 · Noida, India)</span></p>
     </section>
 
-    <section class="section" id="experience">
-      <div class="section-heading"><div><p class="eyebrow">CAREER</p><h2>Work Experience</h2></div><a class="more-link" href="resume.html">Full resume <span aria-hidden="true">↗</span></a></div>
-      <div class="experience-list">
-        <article class="experience-row"><p class="date">May 2025 - CURRENT</p><div><h3>Senior Software Enigneer <span>· TEKsystems Global Services</span></h3><p>Hyderabad, India</p></div><span class="row-arrow" aria-hidden="true">↗</span></article>
-        <article class="experience-row"><p class="date">OCT 2020 — MAY 2025</p><div><h3>Senior Software Enigneer<span>· HCLTech</span></h3><p>Noida, India</p></div><span class="row-arrow" aria-hidden="true">↗</span></article>
-      </div>
-   </section>
-
-    <section class="section" id="education">
-      <div class="section-heading"><div><p class="eyebrow">LEARNING</p><h2>Education</h2></div></div>
-      <div class="experience-list"><article class="experience-row"><p class="date">2021 — Mar 2025</p><div><h3>B.Sc. (Computing and Design) <span>· BITS Pilani</span></h3><p>Work Integrated Learning Programme</p></div></article></div>
+    <section id="education" class="simple-section">
+      <h2>Education</h2>
+      <p><strong>B.Sc. (Computing and Design)</strong>, BITS Pilani, Work Integrated Learning Programme <span class="simple-meta">(2021–2025)</span></p>
     </section>
 
-    <section class="section" id="projects">
-      <div class="section-heading"><div><p class="eyebrow">SELECTED THINGS I’VE MADE</p><h2>Projects</h2></div><a class="more-link" href="projects.html">All projects <span aria-hidden="true">↗</span></a></div>
-      <div class="project-grid">
-        <article class="project-card"><div class="project-art art-lilac"><span class="art-mark">01</span><span class="art-shape shape-one"></span><span class="art-caption">A useful idea, made real.</span></div><div class="project-meta"><div><p class="eyebrow">AI · OPERATIONS</p><h3>A11y Target Size Checker</h3></div><a href="projects.html" aria-label="Read about Project name">↗</a></div><p class="card-copy">A bookmarklet to help testers spot WCAG target-size issues and see clickable areas.</p><div class="tags"><span>Research</span><span>Design</span><span>Development</span></div></article>
-        <article class="project-card"><div class="project-art art-peach"><span class="art-mark">02</span><span class="shape-two">✳</span><span class="art-caption">A small experiment with big curiosity.</span></div><div class="project-meta"><div><p class="eyebrow">ACCESSIBILITY · TOOL</p><h3>ZenOps: Network Incident Agent</h3></div><a href="projects.html" aria-label="Read about Another project">↗</a></div><p class="card-copy">A multi-agent prototype for detecting, diagnosing, and planning remediation for network incidents.</p><div class="tags"><span>Writing</span><span>Community</span></div></article>
-      </div>
+    <section id="projects" class="simple-section">
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="https://github.com/rahulpundir019/A11y-Target-Size">A11y Target Size Checker</a> — a bookmarklet for inspecting clickable areas and target-size issues.</li>
+        <li><a href="https://github.com/rahulpundir019/ZenOps-Agent">ZenOps: Network Incident Agent</a> — a multi-agent prototype for incident detection, diagnosis, and remediation planning.</li>
+      </ul>
+      <p><a href="projects.html">More about my projects →</a></p>
     </section>
 
-    <section class="section lists-section" id="elsewhere">
-      <div class="section-heading"><div><p class="eyebrow">CURRENT CURIOSITIES</p><h2>Things I’m into</h2></div><a class="more-link" href="lists.html">All my lists <span aria-hidden="true">↗</span></a></div>
-      <div class="interest-grid">
-        <article class="interest-card"><span class="interest-icon">↗</span><p class="eyebrow">ON MY NIGHTSTAND</p><h3>Reading</h3><p>Books and articles shaping how I think lately.</p><a class="inline-link" href="reading.html">Browse the reading list <span>↗</span></a></article>
-        <article class="interest-card"><span class="interest-icon">▶</span><p class="eyebrow">NEXT ON THE SCREEN</p><h3>Watching</h3><p>Films, shows, and talks I’ve enjoyed or want to see.</p><a class="inline-link" href="lists.html#watching">Browse the watching list <span>↗</span></a></article>
-        <article class="interest-card"><span class="interest-icon">✳</span><p class="eyebrow">NOTES FROM ALONG THE WAY</p><h3>Now & notes</h3><p>What I’m focused on, learning, and thinking about.</p><a class="inline-link" href="notes.html">Read my latest notes <span>↗</span></a></article>
-      </div>
+    <section id="elsewhere" class="simple-section">
+      <h2>Things I’m happy to share</h2>
+      <ul>
+        <li><a href="reading.html">Books and articles I recommend</a></li>
+        <li><a href="lists.html#watching">Things I’m watching</a></li>
+        <li><a href="notes.html">Notes and other things</a></li>
+      </ul>
     </section>
+
+    <p class="simple-updated">This site is a work in progress. Last updated December 2026.</p>
   </main>
-  <footer class="site-footer wrap"><a class="wordmark" href="#top"></><span>.</span></a><p>Made with care · Last updated <time datetime="2026-12">December 2026</time></p><a href="#top">Back to top ↑</a></footer>
+  <footer class="simple-footer"><span>Rahul Pundir</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>
