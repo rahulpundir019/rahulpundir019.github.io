@@ -4,3 +4,17 @@
 
 /* Reading page */
 .page-intro{padding:70px 0 55px;border-bottom:1px solid var(--line)}.back-link{display:inline-block;font-size:10px;color:#72756e;margin-bottom:46px}.back-link:hover,.inline-link:hover{color:#779b3f}.page-intro .eyebrow{margin-bottom:16px}.page-intro h1{font:600 clamp(43px,7vw,68px)/1.08 Manrope,sans-serif;letter-spacing:-4px;margin:0 0 18px}.page-intro h1 span{font:italic 400 1em var(--serif);letter-spacing:-3px}.page-intro .intro-copy{margin-bottom:0}.reading-section{padding:48px 0 0}.reading-section .section-heading{margin-bottom:17px}.reading-section .section-heading h2{font-size:23px}.reading-list{border-top:1px solid var(--line)}.reading-item{display:grid;grid-template-columns:34px 1fr auto;gap:14px;padding:19px 0;border-bottom:1px solid var(--line);align-items:start}.book-index{font:10px 'DM Mono',monospace;color:#94978f;margin-top:4px}.reading-item h3{font:600 15px Manrope,sans-serif;letter-spacing:-.3px;margin:0 0 4px}.book-author{font:10px 'DM Mono',monospace;color:#777a73;margin:0 0 9px}.book-note{font-size:11px;line-height:1.7;color:#696c65;margin:0;max-width:530px}.reading-status{font:8px 'DM Mono',monospace;letter-spacing:.5px;background:#eeefea;color:#676a62;border-radius:2px;padding:6px 7px;margin-top:1px}.to-read-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}.to-read-list li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:11px}.to-read-list li span:last-child{color:#777a73;font:10px 'DM Mono',monospace}.reading-note{margin:54px 0 0;padding:19px 21px;background:#eeefea}.reading-note p:last-child{font-size:11px;line-height:1.8;color:#696c65;margin:9px 0 0;max-width:700px}@media(max-width:650px){.page-intro{padding:54px 0 42px}.back-link{margin-bottom:34px}.page-intro h1{letter-spacing:-2.5px}.reading-section{padding-top:39px}.reading-item{grid-template-columns:25px 1fr;gap:10px}.reading-status{grid-column:2;justify-self:start;grid-row:2}.book-note{font-size:10px}.reading-note{margin-top:42px}}
+
+/* Dark theme */
+:root{--paper:#151714;--ink:#eef0e9;--muted:#a1a69a;--line:#343831;--green:#c8ec80}
+body{background:var(--paper);color:var(--ink)}
+.site-header nav a,.social-links a,.date,.row-arrow,.book-index,.book-author,.to-read-list li span:last-child{color:#a1a69a}
+.intro-copy,.about-grid p,.experience-row div>p,.card-copy,.interest-card>p:not(.eyebrow),.book-note,.reading-note p:last-child{color:#b0b4aa}
+.intro-copy strong,.about-grid p strong{color:var(--ink)}
+.tags span,.reading-status{background:#292d27;color:#c3c7bc}
+.art-lilac{background:#322d40}.art-peach{background:#3b2e28}.shape-one{background:#887ba9}.shape-one:after{background:#322d40}.shape-two{color:#d98d65}.art-mark,.art-caption{color:#d4d6cd}
+.interest-card{border-color:var(--line)}
+.closing{background:#20241f}.closing:after{color:#292e27}.closing .eyebrow{color:#b1b5ab}
+.reading-note{background:#20241f}
+.button-dark{background:#eef0e9;color:#20231f}
+.button-light{background:var(--green);color:#24271f}
