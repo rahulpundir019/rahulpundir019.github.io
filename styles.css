@@ -159,3 +159,33 @@ body.essay-home,body.subpage{background:#0c0c0b;color:#e8e6e1;font-family:'EB Ga
 
 /* Reading entries occupy the full text column when no category label is present */
 .subpage .recommendation-list li>div:first-child{grid-column:1/-1}
+
+/* Match the reference's 23px desktop type scale */
+body.essay-home,body.subpage{font-size:23px;line-height:1.5}
+.simple-header>a{font-size:40px}
+.simple-header nav a{font-size:22px}
+.simple-main h1,.subpage .page-intro h1{font-size:35px}
+.simple-lead,.subpage .page-intro .intro-copy{font-size:23px;line-height:1.5}
+.simple-links{font-size:20px}
+.simple-section h2,.subpage .section-heading h2,.subpage .reading-section .section-heading h2{font-size:28px}
+.simple-section p,.simple-section li{font-size:21px;line-height:1.5}
+.simple-meta{font-size:18px}
+.subpage .site-header nav a{font-size:21px}
+.subpage .recommendation-list h3,.subpage .reading-item h3{font-size:21px;line-height:1.45}
+.subpage .recommendation-list li p,.subpage .book-note,.subpage .reading-note p:last-child{font-size:19px;line-height:1.5}
+.subpage .recommendation-type,.subpage .book-author,.subpage .to-read-list li span:last-child{font-size:16px}
+@media(max-width:925px){
+ body.essay-home,body.subpage{font-size:20px;line-height:1.4}
+ .simple-header nav a,.subpage .site-header nav a{font-size:18px}
+ .simple-lead,.subpage .page-intro .intro-copy{font-size:20px}
+ .simple-section p,.simple-section li{font-size:18px}
+ .simple-section h2,.subpage .section-heading h2,.subpage .reading-section .section-heading h2{font-size:24px}
+}
+@media(max-width:600px){
+ .simple-header>a{font-size:31px}
+ .simple-header nav a,.subpage .site-header nav a{font-size:16px}
+ .simple-main h1,.subpage .page-intro h1{font-size:29px}
+ .simple-lead,.subpage .page-intro .intro-copy{font-size:18px}
+ .simple-section p,.simple-section li{font-size:17px}
+ .simple-section h2,.subpage .section-heading h2,.subpage .reading-section .section-heading h2{font-size:22px}
+}
