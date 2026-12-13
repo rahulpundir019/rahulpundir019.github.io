@@ -3,60 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rahul Pundir works in accessibility quality assurance and builds tools worth sharing.">
-  <meta name="theme-color" content="#090a09">
-  <title>Rahul Pundir - Homepage</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0b0b0a">
+  <meta name="description" content="Find and share books, films, music, articles, videos, and other things worth passing on.">
+  <title>Worth Sharing — Good things travel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
 </head>
-<body class="essay-home">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="simple-header">
-    <a href="#main" aria-label="Rahul Pundir, home">Rahul Pundir</a>
-    <nav aria-label="Main navigation">
-      <a href="#intro">Intro</a>
-      <a href="#projects">Projects</a>
-      <a href="#share">Things to share</a>
-      <a href="#experience">Work experience</a>
-      <a href="#education">Education</a>
+<body>
+  <a class="skip-link" href="#main">Skip to recommendations</a>
+  <header class="topbar shell">
+    <a class="brand" href="./" aria-label="Worth Sharing home">worth<span>sharing</span><i>.</i></a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a class="nav-current" href="#discover">Discover</a>
+      <a href="#categories">Categories</a>
+      <button class="button button-outline button-small" id="auth-open" type="button">Sign in</button>
     </nav>
   </header>
-  <main id="main" class="simple-main">
-    <section id="intro" aria-labelledby="intro-title">
-      <h1 id="intro-title">Tester / Tinkerer</h1>
-      <p class="simple-lead">I work as Tester by professional atleast now but I also build things, explore new ideas, and share things I’ve found useful.</p>
-      <p class="simple-links"><a href="https://www.linkedin.com/in/rahulpundir019/">LinkedIn</a> · <a href="https://github.com/rahulpundir019">GitHub</a> · <a href="https://www.youtube.com/@RahulPundir019">YouTube</a></p>
+
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> A COMMUNITY RECOMMENDATION SHELF</p>
+      <h1 id="hero-title">Good things<br><em>travel.</em></h1>
+      <p class="hero-copy">Books, films, music, articles, and more—recommended by people who think they’re worth your time.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#discover">Explore recommendations <span aria-hidden="true">↓</span></a>
+        <button class="text-button" id="hero-share" type="button">Share this site <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="hero-rule" aria-hidden="true"></div>
     </section>
 
-    <section id="projects" class="simple-section" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <ul>
-        <li><a href="https://github.com/rahulpundir019/A11y-Target-Size">A11y Target Size Checker</a> — a Accessibility bookmarklet for inspecting clickable areas and target-size issues.</li>
-        <li><a href="https://github.com/rahulpundir019/ZenOps-Agent">ZenOps: Network Incident Agent</a> — a multi-agent prototype for incident detection, diagnosis, and remediation planning.</li>
-      </ul>
-      <p><a href="projects.html">More projects →</a></p>
+    <section id="discover" class="discover" aria-labelledby="discover-title">
+      <div class="section-head">
+        <div><p class="eyebrow">THE COMMUNITY SHELF</p><h2 id="discover-title">All recommendations</h2></div>
+        <button class="button button-light button-small" id="recommend-open" type="button">＋ Add a recommendation</button>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="categories" role="group" aria-label="Filter recommendations by type"></div>
+        <label class="search-box"><span class="visually-hidden">Search recommendations</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search titles or people" autocomplete="off"></label>
+      </div>
+      <div class="profile-banner" id="profile-banner" hidden></div>
+      <div class="preview-note" id="preview-note" hidden></div>
+      <div class="recommendation-list" id="recommendation-list" aria-live="polite" aria-busy="false"></div>
+      <div class="empty-state" id="empty-state" hidden><span aria-hidden="true" class="empty-star">✳</span><h3>Nothing on this shelf yet.</h3><p>Know something worth sharing? Be the first to recommend it.</p><button class="button button-outline" id="empty-add" type="button">Add a recommendation</button></div>
     </section>
 
-    <section id="share" class="simple-section" aria-labelledby="share-title">
-      <h2 id="share-title">Things to share</h2>
-      <ul>
-        <li><a href="reading.html">Books & articles</a></li>
-        <li><a href="lists.html">Recommend Watching</a></li>
-      </ul>
+    <section class="join-panel" aria-labelledby="join-title">
+      <div><p class="eyebrow">YOUR TASTE, PASSED ALONG</p><h2 id="join-title">Make a little shelf<br>of your own.</h2><p>Build a profile, collect your recommendations, and send one simple link to a friend.</p></div>
+      <button class="button button-primary" id="join-open" type="button">Create your profile <span aria-hidden="true">↗</span></button>
     </section>
-
-    <section id="experience" class="simple-section" aria-labelledby="experience-title">
-      <h2 id="experience-title">Work experience</h2>
-      <p><strong>Senior Software Enigneer, TEKsystems Global Services</strong> <span class="simple-meta">(current)</span></p>
-      <p><strong>Senior Software Enigneer, HCLTech</strong> <span class="simple-meta">(October 2020 – May 2025 · Noida, India)</span></p>
-    </section>
-
-    <section id="education" class="simple-section" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <p><strong>B.Sc. (Computing and Design)</strong>, BITS Pilani, Work Integrated Learning Programme <span class="simple-meta">(2021–2025)</span></p>
-    </section>
-
-    <p class="simple-updated">This site is a work in progress. Last updated December 2026.</p>
   </main>
-  <footer class="simple-footer"><a href="#main">Back to top ↑</a></footer>
+
+  <footer class="footer shell"><a class="brand footer-brand" href="./">worth<span>sharing</span><i>.</i></a><p>Good things travel.</p><button class="footer-share" id="footer-share" type="button">Share Worth Sharing ↗</button></footer>
+
+  <dialog class="modal" id="auth-modal" aria-labelledby="auth-title">
+    <form method="dialog" class="modal-close-form"><button class="icon-button close-button" aria-label="Close sign in dialog">×</button></form>
+    <p class="eyebrow">NO PHONE NUMBER NEEDED</p><h2 id="auth-title">Join the shelf.</h2>
+    <p class="modal-intro">Use your email. We’ll send a sign-in link; your profile is created after you confirm it.</p>
+    <div class="auth-tabs" role="tablist" aria-label="Account action"><button class="auth-tab is-active" role="tab" aria-selected="true" data-mode="create" type="button">Create profile</button><button class="auth-tab" role="tab" aria-selected="false" data-mode="signin" type="button">Sign in</button></div>
+    <form id="auth-form">
+      <div id="new-profile-fields">
+        <label for="display-name">Name</label><input id="display-name" name="displayName" maxlength="60" autocomplete="name" required>
+        <label for="handle">Profile link</label><div class="handle-field"><span>rahulpundir019.github.io/?profile=</span><input id="handle" name="handle" maxlength="30" pattern="[a-zA-Z0-9][a-zA-Z0-9_-]{2,29}" autocomplete="username" required aria-describedby="handle-help"></div><p class="field-help" id="handle-help">3–30 letters, numbers, dashes, or underscores.</p>
+      </div>
+      <label for="auth-email">Email address</label><input id="auth-email" type="email" name="email" autocomplete="email" required>
+      <button class="button button-primary full-button" id="auth-submit" type="submit">Email me a confirmation link</button>
+      <p class="form-message" id="auth-message" role="status" aria-live="polite"></p>
+    </form>
+    <p class="privacy-note">Your email is used for sign-in and is never shown on your public profile.</p>
+  </dialog>
+
+  <dialog class="modal" id="recommend-modal" aria-labelledby="recommend-title">
+    <form method="dialog" class="modal-close-form"><button class="icon-button close-button" aria-label="Close recommendation form">×</button></form>
+    <p class="eyebrow">PASS SOMETHING ALONG</p><h2 id="recommend-title">What’s worth a try?</h2>
+    <p class="modal-intro">Share something you’ve enjoyed. Your recommendation will appear on your public profile.</p>
+    <form id="recommend-form">
+      <label for="rec-kind">Type</label><select id="rec-kind" required></select>
+      <label for="rec-title">Name</label><input id="rec-title" maxlength="160" required placeholder="A title people can find">
+      <label for="rec-url">Link</label><input id="rec-url" type="url" required placeholder="https://…" inputmode="url">
+      <label for="rec-note">Why recommend it? <span class="optional">Optional</span></label><textarea id="rec-note" rows="3" maxlength="400" placeholder="A short note for someone deciding whether to try it"></textarea>
+      <button class="button button-primary full-button" id="rec-submit" type="submit">Publish recommendation</button>
+      <p class="form-message" id="rec-message" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
